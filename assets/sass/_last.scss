@@ -1,0 +1,140 @@
+@use "./mixns" as *;
+@use "./variable" as *;
+.last {
+    background-color: #262d33;
+    padding: 60px 0;
+}
+.every {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+
+    .left-one, .careers, .first {
+        border-radius: 10px;
+    }
+    
+.left-one {
+    background-image: url(/img/left-one.svg);
+    .view {
+    width: 555px;
+    height: 570px;
+    display: flex;
+    flex-direction: column;
+    // text-align: center;
+    justify-content: center;
+    align-items: center;
+    h1 {
+        width: 80%;
+        margin: 0 auto;
+        margin-bottom: 50px;
+        font-family: "Roboto Slab", sans-serif;
+        font-weight: 700;
+        font-size: 40px;
+        line-height: 1.25;
+        text-align: center;
+        color: #fff;
+    }
+    button {
+        border-radius: 20px;
+        width: 185px;
+        height: 40px;
+        background: #4592ff;
+        font-weight: 900;
+        font-size: 14px;
+        line-height: 1.42857;
+        color: #fff;
+        border: none;
+        margin-bottom: 40px;
+    }
+}
+}
+.right-one {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    .top-right {
+        .careers {
+            padding: 18px 30px 0 35px;
+            background-color: red;
+            width: 555px;
+            height: 370px;
+            display: flex;
+            background-color: #B4D1E0;
+            .left-text {
+                width: 55%;
+
+            }
+            i {
+                font-weight: 900;
+                font-size: 12px;
+                line-height: 1.25;
+                letter-spacing: 0.04em;
+                text-transform: uppercase;
+                color: #6e99ae;
+            }
+            h2 {
+                font-weight: 700;
+                font-size: 25px;
+                line-height: 1.2;
+                color: #262d33;
+                margin-top: 20px;
+                margin-bottom: 15px;
+            }
+            p {
+                font-weight: 400;
+                font-size: 14px;
+                line-height: 1.42857;
+                color: #4b5157;
+                margin-bottom: 25px;
+            }
+            button {
+                border-radius: 20px;
+                width: 138px;
+                height: 40px;
+                background: #4592ff;
+                font-weight: 900;
+                font-size: 14px;
+                line-height: 1.42857;
+                color: #fff;
+                border: none;
+                i {
+                    color: #fff;
+                }
+            }
+        }
+    }
+}
+.bottom-right {
+    display: flex;
+    gap: 30px;
+    .first {
+        background-color: #fff;
+        width: 263px;
+        height: 170px;
+        padding: 25px;
+        h4 {
+        font-family: "Roboto Slab", sans-serif;
+        font-weight: 700;
+        font-size: 16px;
+        line-height: 1.5625;
+        color: #262d33;
+        }
+        p {
+            font-weight: 400;
+            font-size: 14px;
+            line-height: 1.42857;
+            color: #4b5157;
+            margin-top: 5px;
+            margin-bottom: 10px;
+        }
+        i {
+            font-weight: 400;
+            font-size: 12px;
+            line-height: 1.25;
+            color: #939699;
+        }
+    }
+}
+
+}

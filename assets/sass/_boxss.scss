@@ -1,0 +1,127 @@
+@use "./mixns" as *;
+@use "./variable" as *;
+
+
+.boxss {
+   padding: 76px 0 60px;
+   background-color: #dee1e3;
+ .all-divs {
+    display: flex;
+    flex-direction: column;
+    width: 90%;
+    height: 800px;
+    gap: 30px;
+    .car, .hand, .cat, .card {
+        background-color: #fff;
+        border-radius: 10px;
+    }
+    .car {
+        width: 555px;
+        height: 370px;
+        display: flex;
+        align-items: center;
+        .text-div {
+            width: 40%;
+            margin: 0 auto;
+            p {
+                margin-bottom: 20px;
+            }
+            h2 {
+                font-weight: 700;
+                font-size: 25px;
+                line-height: 1.2;
+                color: #262d33;
+            }
+            p {
+                font-weight: 400;
+                font-size: 14px;
+                line-height: 1.42857;
+                color: #4b5157;
+                margin-top: 20px;
+            }
+        }
+        .img-div img {
+            width: 292px;
+            height: 299px;
+        }
+    } 
+    .hand {
+        background-image: url(/img/hand.svg);
+        padding: 160px 35px 85px 25px;
+        h3 {
+            font-weight: 900;
+            font-size: 12px;
+            line-height: 1.25;
+            letter-spacing: 0.04em;
+            text-transform: uppercase;
+            color: #e7d9ff;
+        }
+        h2 {
+            font-weight: 700;
+            font-size: 16px;
+            line-height: 1.5625;
+            letter-spacing: 0.03em;
+            text-transform: uppercase;
+            color: #fff;
+            margin-top: 10px;
+        }
+    }
+    .cat, .hand {
+        width: 263px;
+        height: 370px;
+        .bottom-text h2{
+            font-weight: 700;
+            font-size: 16px; 
+            line-height: 1.5625;
+            color: #262d33;
+            padding: 15px 25px 30px;
+        }
+    }
+    .card {
+        width: 263px;
+        height: 170px;
+        padding: 25px 25px 30px;
+        h2 {
+            font-weight: 700;
+            font-size: 16px;
+            line-height: 1.5625;
+            color: #262d33;
+        }
+        p {
+            font-weight: 400;
+            font-size: 14px;
+            line-height: 1.42857;
+            color: #4b5157;
+        } 
+        i {
+            font-weight: 400;
+            font-size: 12px;
+            line-height: 1.25;
+            color: #939699;
+        }
+    }
+    .top-divs {
+        display: flex;
+        gap: 32px;
+    }
+    .bottom-divs {
+        display: flex;
+        gap: 30px;
+    }
+    .right-div {
+        display: grid;
+        grid-template-columns: repeat(2, 2fr);
+        gap: 31px;
+    }
+}
+
+}
+
+@media (max-width: 970px) {
+     .right-div {
+        .card {
+           display: none; 
+        }
+     }
+    
+}
